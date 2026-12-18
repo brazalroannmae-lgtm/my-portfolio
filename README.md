@@ -1,2 +1,2 @@
 # my-portfolio
-My Personal Website Portfolio with backend that allows a person to comment
+My personal website portoflio with backend
