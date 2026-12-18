@@ -1,0 +1,166 @@
+Text Responsive portfolio Kai
+
+========== NAV ==========
+.nav__logo
+Amek
+
+.nav__link
+Home - About Me - Projects - Certifications - Comments - Contact Me
+
+
+========== HOME ==========
+.home__social
+https://www.facebook.com/miyuki.suguran
+https://github.com/brazalroannmae-lgtm
+http://instagram.com/_m1yk.2/
+
+* Insert the professions into the js file (HOME TYPED JS), then save.
+
+.home__subtitle
+Hi, I'm a
+
+.home__title
+Roann Mae B. Suguran
+
+.home__description
+Aspiring Web Developer who enjoys exploring new technologies, learning programming, and creating projects. I'm continuously learning and improving my skills to build something meaningful and useful, not only for myself but also for others.
+
+.home__buttons
+Projects
+Certifications
+
+
+========== ABOUT ==========
+.section__title
+About Me
+
+.about__description
+Hello! I'm Roann Mae B. Suguran, a 2nd-year Bachelor of Science in Information Technology (BSIT) student with an interest in web development and the IT field.
+
+I'm continuously learning and improving my skills as I work towards becoming a skilled and creative web developer.
+
+.button
+Contact Me
+
+.about__subtitle
+Skills
+
+.about__item
+HTML
+CSS
+JavaScript
+Python
+C
+C++
+Java
+PHP
+SQL
+MySQL
+phpMyAdmin
+Git
+GitHub
+Adobe Photoshop
+
+
+========== PROJECTS ==========
+.section__title
+Projects
+
+.projects__title
+
+-C
+ATM Simulation
+Calculator
+Number Guessing Game
+Studnt GWA Calculator
+
+-W
+
+
+.projects__description 
+C1 - This project is a console-based application using Java that allows users to perform basic ATM transactions such as checking balance, depositing money, withdrawing money, and changing their PIN.
+
+C2 - This project is a console-based application using C that allows users to do basic math operations such as addition, subtraction, multiplication, and division.
+
+C3 - This project is a console-based game using C++ that allows users to guess a random number between 1 and 100. It gives hints if the guess is too high or too low until the user finds the correct number.
+
+C4 - 
+
+.button
+View Project
+
+========== CONTACT ==========
+.section__title
+Contact Me
+
+.contact__input placeholder
+Names
+Email
+Message
+
+.button
+Send Message
+
+.contact__message
+Message sent s
+uccessfully ✅
+
+.contact__address
+kai@email.com
++123-987654321
+Lima, Perú
+Available: Mon-Fri, 9AM-6PM
+
+https://api.whatsapp.com/send?phone=51123456789&text=Hello, more information!
+https://m.me/bedimcode
+https://t.me/telegram
+
+
+========== CONTACT JS ==========
+The code for sending emails is a sample test.
+
+Create your account at https://www.emailjs.com/ 
+and follow the instructions in the video and images 
+to send emails with your account.
+
+// serviceID - templateID - #form - publicKey
+
+   // Show sent message
+      Message sent successfully ✅
+
+   // Remove message after five seconds
+
+   // Clear input fields
+
+   // Show error message
+      Message not sent (service error) ❌
+
+Subject *
+New message from {{user_name}}
+
+Content *
+Names: {{user_name}}
+
+Email: {{user_email}}
+
+Message: {{user_message}}
+
+Best wishes,
+EmailJS team
+
+
+========== FOOTER ==========
+.footer__logo
+Kai
+
+.footer__links
+Home - About - Projects
+
+.footer__social
+https://www.facebook.com/bedimcode
+https://www.instagram.com/bedimcode/
+https://twitter.com/
+https://www.youtube.com/@Bedimcode
+
+.footer__copy
+&#169; All Rights Reserved By Bedimcode
